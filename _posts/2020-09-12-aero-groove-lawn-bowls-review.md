@@ -5,8 +5,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Aero Groove lawn bowls review: robotic precision manufacturing, mid-bias trajectory, Z-Scoop grip evaluation, and performance score."
-last_modified_at: 2026-11-05 15:30:00 +0000
+last_modified_at: 2026-12-01 11:10:00 +0000
 date: 2020-09-12 13:00:00 -0400
+redirect_from:
+  - /bowls/review/aero-groove-lawn-bowls-review
 review:
   name: "Aero GrooVe Lawn Bowls"
   rating: 9.5

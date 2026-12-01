@@ -36,3 +36,4 @@ plugins:
   - jekyll-paginate
   # - jekyll-sitemap ## Custom sitemap.xml template at repository root handles sitemaps.org generation
   - jekyll-last-modified-at
+  - jekyll-redirect-from
