@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Henselite Tiger EVO vs Aero Quantum: mid-wide bias vs mid-narrow bias line (6.5 vs 4.2) for outdoor grass play. £445 vs £425 RRP (used £160–£180)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-22 13:00:00 -0400
+redirect_from:
+  - /bowls/review/henselite-tiger-evo-vs-aero-quantum-which-is-best
 ---
 <p>Are you a beginner lawn bowler struggling to choose the right set for your gameplay? Don't worry, I've got you covered! In this blog post, we'll be taking a closer look at two of the most popular lawn bowl models out there: the Henselite Tiger EVO and the Aero Quantum. </p>
 

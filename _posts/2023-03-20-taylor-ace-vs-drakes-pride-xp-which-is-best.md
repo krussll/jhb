@@ -10,7 +10,9 @@ featured: false
 description: "Compare Taylor Ace vs Drakes Pride XP: mid bias vs wide bias line (5.0 vs 7.5) tested on outdoor grass surfaces. Compare £395 vs £380 RRP (from £110 used)."
 date: 2023-03-20 13:00:00 -0400
 
-last_modified_at: 2026-11-17 10:25:00 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
+redirect_from:
+  - /bowls/review/taylor-ace-vs-drakes-pride-xp-which-is-best
 ---
 <p>Are you new to lawn bowling and feeling overwhelmed with all the choices out there? Don't worry, I've got you covered. </p>
 

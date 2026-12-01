@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Taylor International vs Taylor Lignoid: wide bias vs wide bias line (7.2 vs 8.5) tested on slow outdoor surfaces. £375 vs £365 RRP (used £80–£95)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-20 13:00:00 -0400
+redirect_from:
+  - /bowls/review/taylor-international-vs-taylor-lignoid-which-is-best
 ---
 <p>Are you a beginner struggling with selecting the right lawn bowl? Don't worry, I have got you covered! In this blog post, we will be discussing two popular models of lawn bowls - the Taylor International and the Taylor Lignoid. </p>
 

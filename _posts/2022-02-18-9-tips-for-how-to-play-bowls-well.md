@@ -10,7 +10,9 @@ pathway: practice-smarter
 next_step: /help/line-and-length-in-lawn-bowls-how-to-win-at-bowls/
 featured: false
 date: 2022-02-18 13:00:00 -0400
-last_modified_at: 2026-11-05 14:45:00 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
+redirect_from:
+  - /help/9-tips-for-how-to-
 ---
     
 

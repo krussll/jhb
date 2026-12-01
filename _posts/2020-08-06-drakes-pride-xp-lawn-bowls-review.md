@@ -5,7 +5,7 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Drakes Pride XP lawn bowls review: wide bias profile, heavy grass performance, Skip suitability, and verdict."
-last_modified_at: 2026-11-05 15:30:00 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2020-08-06 13:00:00 -0400
 review:
   name: "Drakes Pride XP Lawn Bowls"
@@ -17,6 +17,8 @@ review:
     - "Forgiving sweeping finish to navigate around short bowls"
   cons:
     - "Produces a wide line that is difficult to control on fast indoor rinks"
+redirect_from:
+  - /bowls/review/drakes-pride-xp-lawn-bowls-review
 ---
 
 <p>6 reasons to buy/NOT buy Drakes Pride XP lawn bowls.</p>

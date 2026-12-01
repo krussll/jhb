@@ -5,7 +5,7 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Ideal for either indoor or outdoor surfaces, the GTR offers a consistent flat finishing draw shot, and will suit any Southern Hemisphere green."
-last_modified_at: 2026-11-15 11:15:00 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2021-04-30 13:00:00 -0400
 review:
   name: "Taylor GTR Lawn Bowls"
@@ -17,6 +17,8 @@ review:
     - "High quality Taylor finish"
   cons:
     - "May play slightly wide for leads on slick surfaces"
+redirect_from:
+  - /bowls/review/taylor-gtr-lawn-bowl-review
 ---
 
 <p>Ideal for either indoor or outdoor surfaces, the GTR offers a consistent flat finishing draw shot, and will suit any Southern Hemisphere green.</p>

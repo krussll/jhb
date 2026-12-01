@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Henselite Tiger TX vs Drakes Pride d-tec: narrow bias vs narrow bias line (3.5 vs 2.0) for indoor carpet play. £435 vs £375 RRP (used £115–£165)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-21 13:00:00 -0400
+redirect_from:
+  - /bowls/review/henselite-tiger-tx-vs-drakes-pride-d-tec-which-is-best
 ---
 <p>Are you feeling overwhelmed trying to choose the perfect lawn bowl? As a beginner, it can be tough to navigate the different options available. </p>
 

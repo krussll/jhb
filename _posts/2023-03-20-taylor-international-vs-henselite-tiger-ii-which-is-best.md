@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Taylor International vs Henselite Tiger II: wide bias vs mid bias line (7.2 vs 4.8) tested on slow outdoor surfaces. £375 vs £435 RRP (used £95–£150)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-20 13:00:00 -0400
+redirect_from:
+  - /bowls/review/taylor-international-vs-henselite-tiger-ii-which-is-best
 ---
 <p>Hey there! If you're just starting out with lawn bowling, choosing the perfect set of bowls can feel pretty overwhelming. That's why I've put together this guide to help you compare two of the most popular options available: the Taylor International and the Henselite Tiger II. </p>
 

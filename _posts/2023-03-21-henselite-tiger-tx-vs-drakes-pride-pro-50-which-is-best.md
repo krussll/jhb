@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Henselite Tiger TX vs Drakes Pride PRO-50: narrow bias vs mid bias line (3.5 vs 5.2) for indoor carpet play. Compare £435 vs £395 RRP (from £140 used)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-21 13:00:00 -0400
+redirect_from:
+  - /bowls/review/henselite-tiger-tx-vs-drakes-pride-pro-50-which-is-best
 ---
 <p>Are you a beginner struggling to choose the perfect lawn bowl? I know the options available can be overwhelming. So, in this post, I am going to compare two popular models - the Henselite Tiger TX and the Drakes Pride PRO-50. </p>
 

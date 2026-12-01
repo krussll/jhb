@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Drakes Pride Professional vs Drakes Pride PRO-50: both offer versatile mid bias profiles for outdoor grass play. £375 vs £395 RRP (used £100–£140)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-22 13:00:00 -0400
+redirect_from:
+  - /bowls/review/drakes-pride-professional-vs-drakes-pride-pro-50-which-is-best
 ---
 <p>Hey there! If you're a beginner looking to buy a new lawn bowl, you might be feeling a little overwhelmed with all the options out there. But don't worry - I'm here to help you out. </p>
 

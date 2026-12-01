@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Henselite Tiger EVO vs Aero GrooVe: mid-wide bias vs mid bias line (6.5 vs 5.5) tested on outdoor grass surfaces. £445 vs £430 RRP (used £160–£180)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-22 13:00:00 -0400
+redirect_from:
+  - /bowls/review/henselite-tiger-evo-vs-aero-groove-which-is-best
 ---
 <p>Are you a beginner struggling to choose the right lawn bowl? With so many options out there, it can be overwhelming. That's why in this blog post, I'm going to compare two popular models - the Henselite Tiger EVO and the Aero Groove - to help you make an informed decision. </p>
 

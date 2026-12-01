@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Henselite Tiger Pro vs Drakes Pride PRO-50: both feature balanced mid bias draw trajectories for outdoor grass play. £435 vs £395 RRP (used £140–£160)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-22 13:00:00 -0400
+redirect_from:
+  - /bowls/review/henselite-tiger-pro-vs-drakes-pride-pro-50-which-is-best
 ---
 <p>Are you a beginner struggling to choose the perfect lawn bowl for yourself? Well, fret no more because in this blog post, I will help you compare two of the most sought-after lawn bowl models - the Henselite Tiger Pro and the Drakes Pride PRO-50. </p>
 

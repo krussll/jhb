@@ -5,7 +5,7 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Comprehensive Taylor Ace lawn bowls review: bias profile analysis, grip options, indoor vs outdoor performance, and pros & cons for club bowlers."
-last_modified_at: 2026-11-05 15:30:00 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2019-06-20 13:00:00 -0400
 review:
   name: "Taylor Ace Lawn Bowls"
@@ -18,6 +18,8 @@ review:
     - "Strong second-hand value and liquidity"
   cons:
     - "Hard to find sellers on popular online marketplaces like Amazon"
+redirect_from:
+  - /bowls/review/taylor-ace-review
 ---
 
 <p>7 reasons to buy/NOT buy Taylor Ace lawn bowls.</p>

@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Taylor Legacy SL vs Henselite Tiger EVO: wide bias vs mid-wide bias line (8.0 vs 6.5) for outdoor grass play. Compare £365 vs £445 RRP (from £85 used)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-20 13:00:00 -0400
+redirect_from:
+  - /bowls/review/taylor-legacy-sl-vs-henselite-tiger-evo-which-is-best
 ---
 <p>Are you a beginner feeling overwhelmed by the sheer number of lawn bowl options available? Don't worry, I've got you covered. </p>
 

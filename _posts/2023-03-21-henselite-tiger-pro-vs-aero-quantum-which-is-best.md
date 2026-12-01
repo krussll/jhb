@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Henselite Tiger Pro vs Aero Quantum: mid bias vs mid-narrow bias line (5.4 vs 4.2) tested on outdoor grass surfaces. £435 vs £425 RRP (used £160–£160)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-21 13:00:00 -0400
+redirect_from:
+  - /bowls/review/henselite-tiger-pro-vs-aero-quantum-which-is-best
 ---
 <p>Hey there, are you new to lawn bowling and feeling overwhelmed by the variety of options out there? Don't worry, I'm here to help! </p>
 

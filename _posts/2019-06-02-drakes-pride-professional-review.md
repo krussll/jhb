@@ -5,7 +5,7 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "In-depth Drakes Pride Professional review: trajectory analysis, grip variations, running surface versatility, and expert verdict."
-last_modified_at: 2026-11-17 10:28:00 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2019-06-02 13:00:00 -0400
 review:
   name: "Drakes Pride Professional Lawn Bowls"
@@ -20,6 +20,9 @@ review:
   cons:
     - "Can run slightly narrow for late position skips on heavy outdoor turf"
     - "Does not offer modern deep channel grip options"
+redirect_from:
+  - /review/drakes-pride-professional-review
+  - /bowls/review/drakes-pride-professional-review
 ---
 
 <p>9 reasons to buy/NOT buy Drakes Pride Professional lawn bowls.</p>

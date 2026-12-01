@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Taylor Vector VS vs Taylor Ace: narrow bias vs mid bias line (3.2 vs 5.0) on indoor carpet and outdoor grass greens. £385 vs £395 RRP (used £110–£120)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-19 13:00:00 -0400
+redirect_from:
+  - /bowls/review/taylor-vector-vs-vs-taylor-ace-which-is-best
 ---
 <p>Are you a beginner struggling to pick the right lawn bowl? It can be overwhelming with so many options out there. That's where I come in. </p>
 

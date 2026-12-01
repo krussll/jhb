@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Taylor Lazer vs Henselite Tiger Pro: narrow bias vs mid bias line (2.5 vs 5.4) for indoor carpet play. Compare £385 vs £435 RRP (from £120 used)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-20 13:00:00 -0400
+redirect_from:
+  - /bowls/review/taylor-lazer-vs-henselite-tiger-pro-which-is-best
 ---
 <p>Are you feeling overwhelmed trying to choose the right lawn bowl for yourself? If you're a beginner, it can be tough to navigate through the various options available. Don't worry - I am here to help! </p>
 

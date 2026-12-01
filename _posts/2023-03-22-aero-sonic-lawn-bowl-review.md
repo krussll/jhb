@@ -5,7 +5,7 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Aero Sonic lawn bowl review: mid-to-wide trajectory test, wind stability, and head-to-head comparison with Groove and Quantum."
-last_modified_at: 2026-11-15 11:15:00 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-22 13:00:00 -0400
 review:
   name: "Aero Sonic Lawn Bowls"
@@ -17,6 +17,8 @@ review:
     - "Trajectory resists wind disruption"
   cons:
     - "Limited second-hand availability on eBay and online forums"
+redirect_from:
+  - /bowls/review/aero-sonic-lawn-bowl-review
 ---
 
 <p><strong>Aero are one of the big 4 lawn bowls brands on the market, and are known for their innovative approach to designing and manufacturing bowls. Today I will be reviewing their wide biased offering - the Aero Sonic. I'll go over it's spec, as well as its pros and cons to give you a better understanding of whether it is right for you.</strong></p>

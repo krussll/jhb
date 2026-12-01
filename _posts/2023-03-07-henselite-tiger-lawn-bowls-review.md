@@ -5,7 +5,7 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Henselite Tiger lawn bowls review: classic mid-bias draw, outdoor green adaptability, and comparison with Tiger II and Tiger Pro."
-last_modified_at: 2026-11-17 10:28:00 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-07 13:00:00 -0400
 review:
   name: "Henselite Tiger Lawn Bowls"
@@ -18,6 +18,8 @@ review:
     - "Robust Henselite material durability and finish"
   cons:
     - "Not suitable as a dual-purpose indoor bowl"
+redirect_from:
+  - /bowls/review/henselite-tiger-lawn-bowls-review
 ---
 
 <p><strong>Today's market is jampacked with mid-biased bowls, with only a few models dedicated solely to either indoor or outdoor bowlers. This is a real shame as their are some gems out there for those who want to venture outside the "mid biased" comfort zone. in this guide I'll be looking at one such specialist - the Henselite Tiger.</strong></p>

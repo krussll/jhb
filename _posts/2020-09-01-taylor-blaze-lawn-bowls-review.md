@@ -5,7 +5,7 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Taylor Blaze lawn bowls review: mid-narrow bias line, fast surface performance, and comparison to Ace and Vector VS."
-last_modified_at: 2026-11-05 15:30:00 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2020-09-01 13:00:00 -0400
 review:
   name: "Taylor Blaze Lawn Bowls"
@@ -18,6 +18,8 @@ review:
   cons:
     - "Better suited to experienced bowlers than raw beginners"
     - "Taylor Ace offers greater versatility on slow outdoor grass"
+redirect_from:
+  - /review/taylor-blaze-lawn-bowls-review
 ---
 
 <p>6 reasons to buy/NOT buy Taylor Blaze lawn bowls.</p>

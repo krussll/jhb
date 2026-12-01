@@ -7,7 +7,9 @@ categories: [ help ]
 featured: false
 description: "Lawn bowls could be gone at an amatuer level in less than 15 years. Much is needed to save it. Here are my suggestions. Is lawn bowls a dying sport?"
 date: 2021-01-28 13:00:00 -0400
-last_modified_at: 2026-11-15 11:15:00 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
+redirect_from:
+  - "/help/is-lawn-bowls-a-dying-sport/!"
 ---
     
 

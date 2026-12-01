@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Taylor Vector VS vs Drakes Pride XP: narrow bias vs wide bias line (3.2 vs 7.5) tested on indoor carpet surfaces. £385 vs £380 RRP (used £110–£110)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-19 13:00:00 -0400
+redirect_from:
+  - /bowls/review/taylor-vector-vs-vs-drakes-pride-xp-which-is-best
 ---
 <p>Are you new to lawn bowling and feeling overwhelmed with all the options out there? Don't worry, I've got you covered! </p>
 

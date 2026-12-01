@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Henselite Tiger vs Aero Sonic: mid-wide bias vs mid-wide bias line (6.2 vs 6.8) tested on outdoor grass surfaces. £425 vs £435 RRP (used £130–£160)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-21 13:00:00 -0400
+redirect_from:
+  - /bowls/review/henselite-tiger-vs-aero-sonic-which-is-best
 ---
 <p>Are you feeling overwhelmed by the variety of lawn bowls out there? Don't worry, it's completely normal, especially if you're just starting out. That's why I'm here to help you make a decision! </p>
 

@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Henselite Tiger TX vs Henselite Tiger Pro: narrow bias vs mid bias line (3.5 vs 5.4) for indoor carpet play. Compare £435 vs £435 RRP (from £160 used)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-21 13:00:00 -0400
+redirect_from:
+  - /bowls/review/henselite-tiger-tx-vs-henselite-tiger-pro-which-is-best
 ---
 <p>Are you a beginner struggling with choosing the perfect lawn bowl? It can be overwhelming with all the varieties available. But don't worry, I've got you covered in this blog post. </p>
 

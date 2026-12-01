@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Taylor Blaze vs Drakes Pride PRO-50: mid bias vs mid bias line (5.8 vs 5.2) tested on outdoor grass surfaces. Compare £395 vs £395 RRP (from £130 used)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-20 13:00:00 -0400
+redirect_from:
+  - /bowls/review/taylor-blaze-vs-drakes-pride-pro-50-which-is-best
 ---
 <p>Are you a beginner struggling to choose the perfect lawn bowl? I know it can be overwhelming to sift through all the different options out there. That’s why I want to help you out by comparing two of the most popular models: the Taylor Blaze and the Drakes Pride PRO-50. </p>
 

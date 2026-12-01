@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Henselite Tiger II vs Henselite Tiger Pro: mid bias vs mid bias line (4.8 vs 5.4) tested on outdoor grass surfaces. £435 vs £435 RRP (used £150–£160)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-21 13:00:00 -0400
+redirect_from:
+  - /bowls/review/henselite-tiger-ii-vs-henselite-tiger-pro-which-is-best
 ---
 <p>Are you a beginner struggling to choose the perfect lawn bowl? Don't worry, I've got you covered. In this blog post, I'll be introducing you to two popular models of lawn bowls - the Henselite Tiger II and the Henselite Tiger Pro. </p>
 

@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Taylor Blaze vs Henselite Tiger TX: mid bias vs narrow bias line (5.8 vs 3.5) tested on outdoor grass surfaces. £395 vs £435 RRP (used £130–£165)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-20 13:00:00 -0400
+redirect_from:
+  - /bowls/review/taylor-blaze-vs-henselite-tiger-tx-which-is-best
 ---
 <p>Are you feeling overwhelmed by the options when it comes to choosing a lawn bowl? If so, don't worry, you're not alone. As a beginner, it can be tricky to navigate the various models on the market.</p>
 

@@ -7,7 +7,7 @@ categories: [ guide ]
 featured: false
 description: "Explore the leading lawn bowls manufacturers worldwide. Compare Taylor, Henselite, Drakes Pride, and Aero for manufacturing precision, grip tech, and key models."
 date: 2020-06-10 13:00:00 -0400
-last_modified_at: 2026-11-16 16:20:00 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 items:
   - name: "Aero Bowls"
     brand: "Aero"
@@ -66,6 +66,8 @@ faqs:
     answer: "Aero Bowls is currently the only major manufacturer that produces certified half sizes (e.g. 2.5, 3.5, 4.5). This provides a huge advantage for bowlers caught between standard sizes."
   - question: "Where are the major lawn bowls brands manufactured?"
     answer: "Thomas Taylor bowls are manufactured in Glasgow, Scotland. Drakes Pride bowls are made in Liverpool, England. Henselite and Aero bowls are engineered and manufactured in Australia."
+redirect_from:
+  - /openvideo/v/7-best-lawn-bowls-brands
 ---
 
 <p class="lead">What are the best lawn bowls brands today? We break down the leading manufacturers worldwide—comparing manufacturing technology, bias trajectories, grip innovations, and flagship models.</p>

@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Taylor Legacy SL vs Aero GrooVe: wide bias vs mid bias line (8.0 vs 5.5) on outdoor grass and outdoor grass greens. £365 vs £430 RRP (used £85–£160)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-20 13:00:00 -0400
+redirect_from:
+  - /bowls/review/taylor-legacy-sl-vs-aero-groove-which-is-best
 ---
 <p>Are you a beginner struggling to choose the right lawn bowl? It can be overwhelming with all the different options available. But don't worry, I'm here to help. In this blog post, I'll be comparing two of the most popular models - the Taylor Legacy SL and the Aero GrooVe. </p>
 

@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Taylor Lignoid vs Aero Sonic: wide bias vs mid-wide bias line (8.5 vs 6.8) tested on heavy outdoor grass surfaces. £365 vs £435 RRP (used £80–£160)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-20 13:00:00 -0400
+redirect_from:
+  - /bowls/review/taylor-lignoid-vs-aero-sonic-which-is-best
 ---
 <p>Are you a beginner when it comes to lawn bowls and feeling overwhelmed by the different options available? It can be a daunting task, but don't worry - I'm here to help. </p>
 

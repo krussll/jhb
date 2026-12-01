@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Taylor Ace vs Henselite Tiger II: both feature balanced mid bias draw trajectories tested on outdoor grass surfaces. £395 vs £435 RRP (used £120–£150)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-02-24 13:00:00 -0400
+redirect_from:
+  - /bowls/review/taylor-ace-vs-henselite-tiger-ii-which-is-best
 ---
 <p>The Taylor Ace and the Henselite Tiger II are two of the most popular models of bowls in the world. But what makes them so great, and which is best for you?</p>
 

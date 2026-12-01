@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Henselite Tiger vs Drakes Pride XP: mid-wide bias vs wide bias line (6.2 vs 7.5) tested on outdoor grass surfaces. £425 vs £380 RRP (used £110–£130)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-21 13:00:00 -0400
+redirect_from:
+  - /bowls/review/henselite-tiger-vs-drakes-pride-xp-which-is-best
 ---
 <p>Are you a beginner lawn bowler who feels overwhelmed by the many options available? Choosing the right lawn bowl can be intimidating, especially when you're new to the game. But fear not, this blog post is here to help! </p>
 

@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Taylor Lazer vs Henselite Tiger EVO: narrow bias vs mid-wide bias line (2.5 vs 6.5) tested on indoor carpet surfaces. £385 vs £445 RRP (used £120–£180)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-20 13:00:00 -0400
+redirect_from:
+  - /bowls/review/taylor-lazer-vs-henselite-tiger-evo-which-is-best
 ---
 <p>Hey there! If you're new to lawn bowling, choosing the right equipment can feel overwhelming. That's where we come in - in this post, I'm going to compare two popular lawn bowls models: the Taylor Lazer and the Henselite Tiger EVO. </p>
 

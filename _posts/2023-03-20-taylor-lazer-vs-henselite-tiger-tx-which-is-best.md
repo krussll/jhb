@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Taylor Lazer vs Henselite Tiger TX: narrow bias vs narrow bias line (2.5 vs 3.5) tested on indoor carpet surfaces. £385 vs £435 RRP (used £120–£165)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-20 13:00:00 -0400
+redirect_from:
+  - /bowls/review/taylor-lazer-vs-henselite-tiger-tx-which-is-best
 ---
 <p>Hey there! If you're new to lawn bowling, you might be feeling overwhelmed by all the different types of lawn bowls out there. Don't worry - I'm here to help! In this blog post, I'll be comparing two of the most popular models: the Taylor Lazer and the Henselite Tiger TX. </p>
 

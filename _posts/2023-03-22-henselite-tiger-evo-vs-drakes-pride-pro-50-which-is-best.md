@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Henselite Tiger EVO vs Drakes Pride PRO-50: mid-wide bias vs mid bias line (6.5 vs 5.2) for outdoor grass play. £445 vs £395 RRP (used £140–£180)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-22 13:00:00 -0400
+redirect_from:
+  - /bowls/review/henselite-tiger-evo-vs-drakes-pride-pro-50-which-is-best
 ---
 <p>Are you feeling overwhelmed by the countless options available when it comes to choosing the perfect lawn bowl? As a beginner, it can be tough to know where to start. </p>
 

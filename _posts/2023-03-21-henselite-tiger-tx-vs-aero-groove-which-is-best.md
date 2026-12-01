@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Henselite Tiger TX vs Aero GrooVe: narrow bias vs mid bias line (3.5 vs 5.5) tested on indoor carpet surfaces. £435 vs £430 RRP (used £160–£165)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-21 13:00:00 -0400
+redirect_from:
+  - /bowls/review/henselite-tiger-tx-vs-aero-groove-which-is-best
 ---
 <p>Are you new to lawn bowling and feeling overwhelmed by the variety of options out there? Don't worry, I've got your back. </p>
 

@@ -8,8 +8,10 @@ author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Taylor International vs Drakes Pride Professional: wide bias vs mid bias line (7.2 vs 5.2) for slow outdoor play. £375 vs £375 RRP (used £95–£100)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-01 11:32:00 +0000
 date: 2023-03-20 13:00:00 -0400
+redirect_from:
+  - /bowls/review/taylor-international-vs-drakes-pride-professional-which-is-best
 ---
 <p>Hey there! If you're a beginner, I know choosing the right lawn bowl for you can be overwhelming. With so many options out there, it's tough to know where to start. </p>
 
