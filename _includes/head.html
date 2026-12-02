@@ -5,6 +5,18 @@
   {% assign has_explicit_description = true %}
   {% if raw_description == nil or raw_description == "" %}
   {% assign has_explicit_description = false %}
+  {% assign raw_description = page.summary | strip %}
+  {% endif %}
+  {% if raw_description == nil or raw_description == "" %}
+  {% if page.collection == 'clubs' or page.layout == 'club' %}
+  {% assign club_name = page.name | default: page.title %}
+  {% assign club_city_label = page.city_name | default: page.city | capitalize %}
+  {% assign club_surfaces = page.surfaces | join: ', ' %}
+  {% assign club_formats = page.formats | join: ', ' %}
+  {% capture raw_description %}{{ club_name }}{% if page.area or club_city_label %} in {% if page.area %}{{ page.area }}{% if club_city_label %}, {% endif %}{% endif %}{{ club_city_label }}{% endif %}: {% if club_surfaces != "" %}{{ club_surfaces }}, {% endif %}{% if club_formats != "" %}{{ club_formats }}, {% endif %}beginner access & visitor info.{% endcapture %}
+  {% endif %}
+  {% endif %}
+  {% if raw_description == nil or raw_description == "" %}
   {% assign raw_description = page.excerpt %}
   {% endif %}
   {% if raw_description == nil or raw_description == "" %}
