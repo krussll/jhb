@@ -63,7 +63,7 @@
   {% assign og_image = page.background | default: page.image | default: page.header_image %}
   {% if og_image == nil or og_image == "" %}
   {% if page.content contains '<img ' %}
-      {% assign img_tag_parts = page.content | split: ' <img ' %}
+      {% assign img_tag_parts = page.content | split: '<img ' %}
       {% assign first_img_tag = img_tag_parts[1] | split: '>' | first %}
   {% if first_img_tag contains 'src="' %}
   {% assign extracted_src = first_img_tag | split: 'src="' | last | split: '"' | first %}
