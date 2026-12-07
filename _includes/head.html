@@ -22,10 +22,17 @@
   {% if raw_description == nil or raw_description == "" %}
   {% assign raw_description = site.description %}
   {% endif %}
+  {% assign is_paginated_subpage = false %}
+  {% if paginator and paginator.page > 1 %}
+  {% assign is_paginated_subpage = true %}
+  {% endif %}
   {% if has_explicit_description %}
   {% assign page_description = raw_description | strip_html | normalize_whitespace %}
   {% else %}
   {% assign page_description = raw_description | strip_html | normalize_whitespace | truncate: 160 %}
+  {% endif %}
+  {% if is_paginated_subpage %}
+  {% assign page_description = page_description | append: ' - Page ' | append: paginator.page %}
   {% endif %}
 
   {% assign canonical_url = page.url | replace:'index.html','' | absolute_url %}
@@ -90,7 +97,7 @@
 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  {% if page.noindex or page.sitemap == false %}
+  {% if page.noindex or page.sitemap == false or is_paginated_subpage %}
   <meta name="robots" content="noindex, follow">
   {% else %}
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -102,6 +109,9 @@
   only appended when the full title stays under 70 characters (Bing guidance).
   {% endcomment %}
   {% assign title_tag_base = page.seo_title | default: page.title %}
+  {% if is_paginated_subpage and title_tag_base %}
+  {% assign title_tag_base = title_tag_base | append: ' - Page ' | append: paginator.page %}
+  {% endif %}
   {% if title_tag_base %}
   {% assign title_tag_branded = title_tag_base | append: ' - ' | append: site.title %}
   {% assign title_tag_branded_check = title_tag_branded | escape %}
