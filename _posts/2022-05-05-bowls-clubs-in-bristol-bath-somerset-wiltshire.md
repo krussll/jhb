@@ -10,7 +10,7 @@ description: "Discover premier bowling clubs across Bristol, Bath, Somerset, and
 background: "/img/posts/lawn-bowls-green-speed.jpg"
 image: "/img/posts/lawn-bowls-green-speed.jpg"
 date: 2022-05-05 13:00:00 -0400
-last_modified_at: 2026-11-16 17:15:00 +0000
+last_modified_at: 2026-12-09 13:10:00 +0000
 faqs:
   - question: "How many bowling clubs are there across Bristol, Bath, Somerset, and Wiltshire?"
     answer: "The West Country region encompassing Bristol, Bath, Somerset, and Wiltshire is home to more than 80 active clubs. These include major international indoor stadiums like Clarrie Dunbar (near Frome/Bath) and City & County of Bristol, historic seaside clubs like Weston-super-Mare, and dozens of community outdoor and short mat clubs."
@@ -78,7 +78,7 @@ The area is also home to world-renowned indoor venues such as Clarrie Dunbar, wh
       <ul class="small mb-0 pl-3">
         <li><a href="{{ '/guide/best-lawn-bowls-for-indoors/' | relative_url }}"><strong>Best Bowls for Indoor Play:</strong></a> Top models engineered for true carpet rinks.</li>
         <li><a href="{{ '/review/bowls/taylor-vector-vs-review/' | relative_url }}"><strong>Taylor Vector VS:</strong></a> Slim-line profile engineered for fast indoor stadiums.</li>
-        <li><a href="{{ '/post/guide-to-short-mat-bowls/' | relative_url }}"><strong>Guide to Short Mat Bowls:</strong></a> Rules, equipment, and tactics for short mat winter play.</li>
+        <li><a href="{{ '/guide/guide-to-short-mat-bowls/' | relative_url }}"><strong>Guide to Short Mat Bowls:</strong></a> Rules, equipment, and tactics for short mat winter play.</li>
       </ul>
     </div>
   </div>

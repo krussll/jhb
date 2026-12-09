@@ -10,7 +10,7 @@ description: "Explore the best bowling clubs across Yorkshire: Leeds, York, Shef
 background: "/img/posts/Club-Directory-1024x576.jpg"
 image: "/img/posts/Club-Directory-1024x576.jpg"
 date: 2022-05-07 13:00:00 -0400
-last_modified_at: 2026-11-16 17:15:00 +0000
+last_modified_at: 2026-12-09 13:10:00 +0000
 faqs:
   - question: "How many bowling clubs are there across Yorkshire?"
     answer: "Yorkshire is home to over 150 active bowling clubs across West, South, North, and East Yorkshire. These include major winter indoor arenas like the 8-rink York & District Indoor Bowls Club and Leeds Indoor Bowls Centre, historic crown green clubs in Sheffield and Huddersfield dating to the 1850s, and coastal flat green greens in Scarborough and Bridlington."
@@ -59,7 +59,7 @@ Whether you are looking to master the borrows of an undulating crown green in Sh
       <ul class="small mb-0 pl-3">
         <li><strong>Equipment:</strong> Crown green bowls weighted in pounds and ounces (2lb 4oz &ndash; 2lb 10oz, 2-full bias) plus biased yellow jacks.</li>
         <li><strong>Historic Clubs:</strong> Huddersfield (est. 1858), Meersbrook Sheffield, Whiteley Woods, Bradford Lister Park.</li>
-        <li><a href="{{ '/post/are-crown-green-bowls-the-same-as-flat-green-bowls/' | relative_url }}"><strong>Crown vs Flat Green Guide</strong></a></li>
+        <li><a href="{{ '/crown-green-bowls/are-crown-green-bowls-the-same-as-flat-green-bowls/' | relative_url }}"><strong>Crown vs Flat Green Guide</strong></a></li>
       </ul>
     </div>
   </div>

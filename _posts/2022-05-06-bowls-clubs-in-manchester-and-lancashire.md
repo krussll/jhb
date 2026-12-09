@@ -10,7 +10,7 @@ description: "Complete guide to bowling clubs in Greater Manchester and Lancashi
 background: "/img/posts/Are-crown-green-bowls-the-same-as-flat-green-bowls.jpg"
 image: "/img/posts/Are-crown-green-bowls-the-same-as-flat-green-bowls.jpg"
 date: 2022-05-06 13:00:00 -0400
-last_modified_at: 2026-11-16 17:15:00 +0000
+last_modified_at: 2026-12-09 13:10:00 +0000
 faqs:
   - question: "What is the main difference between Crown Green and Flat Green bowls clubs?"
     answer: "In Crown Green bowls—the dominant code across Manchester and Lancashire—the green is convex with an elevated 'crown' in the centre, allowing play in any direction across the turf using biased jacks and smaller bowls (typically 2lb 4oz to 2lb 10oz with a 2-full bias). Flat green bowls is played in defined rectangular rinks on a laser-level surface towards a non-biased white jack using larger bowls (sizes 00 to 4)."
@@ -60,7 +60,7 @@ Understanding the difference between **Crown Green**, **Flat Green**, and **Indo
         <li><strong>No Rinks:</strong> Play can be sent in any direction across the entire green.</li>
         <li><strong>Biased Jack:</strong> The jack itself is biased (with two small white dots) and curves when bowled.</li>
         <li><strong>Bowls:</strong> Smaller, denser bowls weighted in pounds and ounces (usually 2lb 4oz to 2lb 10oz with a 2-full bias) rather than size numbers.</li>
-        <li><a href="{{ '/post/are-crown-green-bowls-the-same-as-flat-green-bowls/' | relative_url }}"><strong>Read: Crown vs. Flat Green Guide</strong></a></li>
+        <li><a href="{{ '/crown-green-bowls/are-crown-green-bowls-the-same-as-flat-green-bowls/' | relative_url }}"><strong>Read: Crown vs. Flat Green Guide</strong></a></li>
       </ul>
     </div>
   </div>
