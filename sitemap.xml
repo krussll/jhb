@@ -10,7 +10,7 @@ layout: null
     <priority>1.0</priority>
   </url>
   {% for page in site.pages %}
-    {% if page.url contains '.xml' or page.url contains '.txt' or page.url contains '.css' or page.url contains '.js' or page.url contains '404' or page.sitemap == false or page.url == '/' or page.url == '/index.html' or page.url contains '/posts/page' %}
+    {% if page.url contains '.xml' or page.url contains '.txt' or page.url contains '.css' or page.url contains '.js' or page.url contains '404' or page.sitemap == false or page.noindex or page.url == '/' or page.url == '/index.html' or page.url contains '/posts/page' %}
       {% continue %}
     {% endif %}
     {% if page.url contains 'preview' %}
