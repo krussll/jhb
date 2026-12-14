@@ -12,7 +12,7 @@ ebay_domain: "ebay.com"
 currency_symbol: "$"
 price_currency: "USD"
 date: 2026-11-12 09:00:00 +0000
-last_modified_at: 2026-12-01 11:45:00 +0000
+last_modified_at: 2026-12-14 09:10:00 +0000
 items:
   - model_id: "taylor-vector-vs"
     name: "Taylor Vector VS"
@@ -94,7 +94,7 @@ faqs:
 
 <ul>
   <li><strong>Sunbelt &amp; Synthetic Turf (14–18+ seconds):</strong> Clubs in the <a href="{{ '/bowls-clubs/bowls-clubs-in-southern-california/' | relative_url }}">Southwest (Southern California)</a>, South Central (<a href="{{ '/bowls-clubs/bowls-clubs-in-arizona-and-mountain-west/' | relative_url }}">Arizona &amp; Mountain West</a> and Texas), and <a href="{{ '/bowls-clubs/bowls-clubs-in-florida-and-southeast-usa/' | relative_url }}">Southeast (Florida &amp; Southeast USA)</a> predominantly use hybrid Bermuda grass (such as TifDwarf or Champion), fast-drying Har-Tru clay, or high-speed artificial carpets. These surfaces run fast and true year-round, meaning a bowl spends longer decelerating and has more time for its bias to bite.</li>
-  <li><strong>Northern, Midwest &amp; Pacific Northwest Grass (12–14.5 seconds):</strong> Clubs in the Northeast, Central, Northwest, and <a href="{{ '/bowls-clubs/bowls-clubs-in-northern-california/' | relative_url }}">Pacific Inter-Mountain (Northern California)</a> divisions often play on bentgrass or cool-season natural turf. Early spring and late autumn sessions can play slightly heavier, rewarding a moderate mid-bias arc.</li>
+  <li><strong>Northern, Midwest &amp; Pacific Northwest Grass (12–14.5 seconds):</strong> Clubs in the <a href="{{ '/bowls-clubs/bowls-clubs-in-northeast-and-mid-atlantic-usa/' | relative_url }}">Northeast &amp; Mid-Atlantic</a>, Central, Northwest, and <a href="{{ '/bowls-clubs/bowls-clubs-in-northern-california/' | relative_url }}">Pacific Inter-Mountain (Northern California)</a> divisions often play on bentgrass or cool-season natural turf. Early spring and late autumn sessions can play slightly heavier, rewarding a moderate mid-bias arc.</li>
 </ul>
 
 <p>Because the majority of US tournament play—including the US Open and Bowls USA National Championships—takes place on fast 15+ second greens, narrow and mid-narrow models dominate American rinks. For a deeper dive into quick surfaces, see our <a href="{{ '/guide/best-lawn-bowls-for-fast-greens' | relative_url }}">best lawn bowls for fast greens guide</a>.</p>

@@ -1,0 +1,288 @@
+- slug: "new-york-lawn-bowling-club"
+  name: "New York Lawn Bowling Club"
+  city: "northeast-mid-atlantic-usa"
+  city_name: "Northeast & Mid-Atlantic USA"
+  city_url: "/bowls-clubs/bowls-clubs-in-northeast-and-mid-atlantic-usa/"
+  country: "United States"
+  country_code: "US"
+  area: "Manhattan, New York"
+  address: "Central Park (West 69th St, North of Sheep Meadow), New York, NY"
+  postcode: "10023"
+  surfaces:
+    - "Outdoor Grass"
+  formats:
+    - "Flat Green"
+    - "Social Bowls"
+    - "Tournament"
+  season: "May–October (Daily member play & scheduled open clinics)"
+  rinks_info: "Historic Central Park natural grass greens (est. 1926)"
+  beginner_friendly: true
+  barefoot_social: false
+  loan_bowls: true
+  bar_clubhouse: true
+  website: "https://www.nylawnbowling.com/"
+  maps_query: "New+York+Lawn+Bowling+Club+Central+Park+West+69th+St+New+York+NY+10023"
+  profile_page: true
+  summary: "Iconic Central Park lawn bowling club founded in 1926 just north of Sheep Meadow, offering seasonal grass greens, club tournaments, and beginner clinics."
+  about: >
+    Situated in the heart of Manhattan's Central Park near West 69th Street just north of Sheep Meadow, the New York Lawn Bowling Club (est. 1926) is one of America's most recognizable urban bowling venues. Affiliated with Bowls USA's Northeast Division, the club plays on manicured natural grass greens from May through October. Prospective members and newcomers can attend scheduled introductory sessions with club loan bowls; flat-soled shoes are required to protect the turf.
+
+- slug: "essex-county-lawn-bowling-club"
+  name: "Essex County Lawn Bowling Club"
+  city: "northeast-mid-atlantic-usa"
+  city_name: "Northeast & Mid-Atlantic USA"
+  city_url: "/bowls-clubs/bowls-clubs-in-northeast-and-mid-atlantic-usa/"
+  country: "United States"
+  country_code: "US"
+  area: "Northern New Jersey (Bloomfield)"
+  address: "Watsessing Park (Maolis & Glenwood Avenues), Bloomfield, NJ"
+  postcode: "07003"
+  surfaces:
+    - "Outdoor Synthetic"
+  formats:
+    - "Flat Green"
+    - "Social Bowls"
+    - "Tournament"
+  season: "May–October (Regular evening & weekend draws; Northeast Division events)"
+  rinks_info: "Full-size synthetic green in Watsessing Park (est. 1920s)"
+  beginner_friendly: true
+  barefoot_social: false
+  loan_bowls: true
+  bar_clubhouse: true
+  website: "https://www.njbowls.com/"
+  maps_query: "Essex+County+Lawn+Bowling+Club+Watsessing+Park+Bloomfield+NJ+07003"
+  profile_page: true
+  summary: "Historic 1920s New Jersey club in Bloomfield's Watsessing Park featuring a true synthetic green, open houses, and Northeast Division tournament play."
+  about: >
+    Established in the 1920s in Essex County's historic Watsessing Park near Maolis and Glenwood Avenues in Bloomfield, Essex County Lawn Bowling Club is New Jersey's flagship Bowls USA Northeast Division venue. Its synthetic green provides consistent pace throughout the spring-to-autumn season, hosting regional Northeast Division tournaments, social draws, and public open-house sessions with complimentary loan bowls and instruction.
+
+- slug: "frick-park-lawn-bowling-club"
+  name: "Frick Park Lawn Bowling Club"
+  city: "northeast-mid-atlantic-usa"
+  city_name: "Northeast & Mid-Atlantic USA"
+  city_url: "/bowls-clubs/bowls-clubs-in-northeast-and-mid-atlantic-usa/"
+  country: "United States"
+  country_code: "US"
+  area: "Pittsburgh, Pennsylvania"
+  address: "7300 Reynolds Street (Frick Park), Pittsburgh, PA"
+  postcode: "15208"
+  surfaces:
+    - "Outdoor Grass"
+  formats:
+    - "Flat Green"
+    - "Social Bowls"
+    - "Tournament"
+  season: "May–October (Weekly leagues, social bowls & free Sunday clinics)"
+  rinks_info: "2 natural grass greens (14 rinks)"
+  beginner_friendly: true
+  barefoot_social: false
+  loan_bowls: true
+  bar_clubhouse: true
+  website: "https://www.lawnbowlingpittsburgh.org/"
+  maps_query: "Frick+Park+Lawn+Bowling+Club+7300+Reynolds+Street+Pittsburgh+PA+15208"
+  profile_page: true
+  summary: "Pennsylvania's only public lawn bowling greens—founded in 1938 in Pittsburgh's Point Breeze neighborhood with 14 grass rinks and free beginner lessons."
+  about: >
+    Founded in 1938 at the northern edge of Frick Park in Pittsburgh's Point Breeze neighborhood, Frick Park Lawn Bowling Club operates in partnership with Pittsburgh Citiparks and maintains Pennsylvania's only public lawn bowling greens. With two full grass greens spanning 14 rinks, the club supports lively evening leagues, Northeast Division championships, and welcoming free beginner lessons with club-supplied bowls.
+
+- slug: "buck-hill-falls-lawn-bowling-club"
+  name: "Buck Hill Falls Lawn Bowling Club"
+  city: "northeast-mid-atlantic-usa"
+  city_name: "Northeast & Mid-Atlantic USA"
+  city_url: "/bowls-clubs/bowls-clubs-in-northeast-and-mid-atlantic-usa/"
+  country: "United States"
+  country_code: "US"
+  area: "Pocono Mountains, Pennsylvania"
+  address: "270 Golf Drive, Buck Hill Falls, PA"
+  postcode: "18323"
+  surfaces:
+    - "Outdoor Grass"
+  formats:
+    - "Flat Green"
+    - "Social Bowls"
+    - "Tournament"
+  season: "May–October (Summer community leagues & Northeast Division play)"
+  rinks_info: "Dedicated championship greens at Buck Hill Falls"
+  beginner_friendly: true
+  barefoot_social: false
+  loan_bowls: true
+  bar_clubhouse: true
+  website: "https://www.buckhillfalls.com/"
+  maps_query: "Buck+Hill+Falls+270+Golf+Drive+Buck+Hill+Falls+PA+18323"
+  profile_page: true
+  summary: "Storied Pocono Mountains residential club with a century-old lawn bowling tradition, dedicated greens, and past U.S. Championship hosting pedigree."
+  about: >
+    Nestled in the Pocono Mountains of northeastern Pennsylvania, Buck Hill Falls Lawn Bowling Club boasts one of the deepest competitive traditions in American lawn bowls, having hosted past U.S. National Championships alongside regular Bowls USA Northeast Division events. Maintained as part of the Buck Hill Falls community, the greens welcome members and accompanied guests for seasonal leagues, friendly roll-ups, and tournaments.
+
+- slug: "skytop-lawn-bowling-club"
+  name: "Skytop Lawn Bowling Club"
+  city: "northeast-mid-atlantic-usa"
+  city_name: "Northeast & Mid-Atlantic USA"
+  city_url: "/bowls-clubs/bowls-clubs-in-northeast-and-mid-atlantic-usa/"
+  country: "United States"
+  country_code: "US"
+  area: "Pocono Mountains, Pennsylvania"
+  address: "One Skytop Lodge Road, Skytop, PA"
+  postcode: "18357"
+  surfaces:
+    - "Outdoor Grass"
+  formats:
+    - "Flat Green"
+    - "Social Bowls"
+    - "Tournament"
+  season: "Spring–Fall (Daily resort guest clinics & club events)"
+  rinks_info: "Historic resort lawn bowling green"
+  beginner_friendly: true
+  barefoot_social: false
+  loan_bowls: true
+  bar_clubhouse: true
+  website: "https://www.skytop.com/"
+  maps_query: "Skytop+Lodge+One+Skytop+Lodge+Road+Skytop+PA+18357"
+  profile_page: true
+  summary: "Historic Pocono Mountains resort green at Skytop Lodge offering complimentary bowls equipment, daily guest clinics, and Northeast Division hospitality."
+  about: >
+    Set on the manicured grounds of the historic Skytop Lodge in Pennsylvania's Pocono Mountains, Skytop Lawn Bowling Club pairs classic resort elegance with active Bowls USA Northeast Division play. Resort guests and visiting bowlers enjoy complimentary equipment rentals and daily introductory classes from spring through fall on a scenic mountain-air green.
+
+- slug: "thistle-lawn-bowling-club"
+  name: "Thistle Lawn Bowling Club"
+  city: "northeast-mid-atlantic-usa"
+  city_name: "Northeast & Mid-Atlantic USA"
+  city_url: "/bowls-clubs/bowls-clubs-in-northeast-and-mid-atlantic-usa/"
+  country: "United States"
+  country_code: "US"
+  area: "Greater Hartford, Connecticut"
+  address: "1561 Asylum Avenue (Elizabeth Park), West Hartford, CT"
+  postcode: "06105"
+  surfaces:
+    - "Outdoor Grass"
+  formats:
+    - "Flat Green"
+    - "Social Bowls"
+    - "Tournament"
+  season: "May–October (Regular jitneys, leagues & Northeast Division play)"
+  rinks_info: "Traditional natural grass green in Elizabeth Park (est. 1913)"
+  beginner_friendly: true
+  barefoot_social: false
+  loan_bowls: true
+  bar_clubhouse: true
+  website: "https://www.thistlelawnbowling.com/"
+  maps_query: "Thistle+Lawn+Bowling+Club+Elizabeth+Park+1561+Asylum+Ave+West+Hartford+CT+06105"
+  profile_page: true
+  summary: "Centennial New England club founded in 1913 in West Hartford's famed Elizabeth Park Rose Garden grounds, hosting weekly jitneys and regional play."
+  about: >
+    Founded in 1913 by Scottish-American bowlers in Hartford's Colt Park before moving to picturesque Elizabeth Park, Thistle Lawn Bowling Club is one of New England's oldest active bowls clubs. Playing on a natural grass green maintained alongside the Elizabeth Park Conservancy, Thistle runs welcoming weekly "jitneys," club championships, and free introductory sessions for local newcomers.
+
+- slug: "fernleigh-lawn-bowling-club"
+  name: "Fernleigh Lawn Bowling Club"
+  city: "northeast-mid-atlantic-usa"
+  city_name: "Northeast & Mid-Atlantic USA"
+  city_url: "/bowls-clubs/bowls-clubs-in-northeast-and-mid-atlantic-usa/"
+  country: "United States"
+  country_code: "US"
+  area: "Greater Hartford, Connecticut"
+  address: "35 Lancaster Road, West Hartford, CT"
+  postcode: "06119"
+  surfaces:
+    - "Outdoor Grass"
+  formats:
+    - "Flat Green"
+    - "Social Bowls"
+    - "Tournament"
+  season: "May–October (Club draws, social events & Northeast Division tournaments)"
+  rinks_info: "Private neighborhood grass green"
+  beginner_friendly: true
+  barefoot_social: false
+  loan_bowls: true
+  bar_clubhouse: true
+  website: "https://flbc.info/"
+  maps_query: "Fernleigh+Lawn+Bowling+Club+35+Lancaster+Road+West+Hartford+CT+06119"
+  profile_page: true
+  summary: "Tucked-away West Hartford lawn bowling club in the Fernleigh neighborhood, combining active Bowls USA Northeast Division competition with friendly club draws."
+  about: >
+    Tucked into a quiet residential enclave at 35 Lancaster Road in West Hartford, Fernleigh Lawn Bowling Club is a cornerstone of Connecticut lawn bowls and an active member of Bowls USA's Northeast Division. The club maintains a well-kept natural grass green and clubhouse, hosting regular evening and weekend draws, inter-club matches with neighboring Thistle LBC, and beginner-friendly open days.
+
+- slug: "new-bedford-lawn-bowling-club"
+  name: "New Bedford Lawn Bowling Club (Hazelwood Park)"
+  city: "northeast-mid-atlantic-usa"
+  city_name: "Northeast & Mid-Atlantic USA"
+  city_url: "/bowls-clubs/bowls-clubs-in-northeast-and-mid-atlantic-usa/"
+  country: "United States"
+  country_code: "US"
+  area: "South Coast, Massachusetts"
+  address: "553 Brock Avenue (Hazelwood Park), New Bedford, MA"
+  postcode: "02740"
+  surfaces:
+    - "Outdoor Grass"
+  formats:
+    - "Flat Green"
+    - "Social Bowls"
+  season: "May–October (Seasonal municipal park schedule)"
+  rinks_info: "Historic Hazelwood Park bowling & croquet greens"
+  beginner_friendly: true
+  barefoot_social: false
+  loan_bowls: true
+  bar_clubhouse: false
+  website: "https://newbedfordma.myrec.com/"
+  maps_query: "Hazelwood+Park+553+Brock+Ave+New+Bedford+MA+02740"
+  profile_page: true
+  summary: "Coastal Massachusetts municipal lawn bowling greens at historic Hazelwood Park, supporting community roll-ups and seasonal Northeast Division visits."
+  about: >
+    Located along Buzzards Bay at 553 Brock Avenue in New Bedford's Hazelwood Park, the Hazelwood Bowling Greens are a rare surviving coastal Massachusetts public lawn bowling facility. Managed through New Bedford Parks, Recreation & Beaches in partnership with local bowlers, the park's historic grass greens host seasonal social play and community sessions from late spring through early autumn.
+
+- slug: "chesapeake-bay-lawn-bowling-club"
+  name: "Chesapeake Bay Lawn Bowling Club"
+  city: "northeast-mid-atlantic-usa"
+  city_name: "Northeast & Mid-Atlantic USA"
+  city_url: "/bowls-clubs/bowls-clubs-in-northeast-and-mid-atlantic-usa/"
+  country: "United States"
+  country_code: "US"
+  area: "Northern Neck / Middle Peninsula, Virginia"
+  address: "1860 Twiggs Ferry Road, Hartfield, VA"
+  postcode: "23071"
+  surfaces:
+    - "Outdoor Grass"
+  formats:
+    - "Flat Green"
+    - "Social Bowls"
+    - "Tournament"
+  season: "April–November (Extended Mid-Atlantic outdoor season)"
+  rinks_info: "Championship grass greens shared with Chesapeake Bay Croquet Club"
+  beginner_friendly: true
+  barefoot_social: false
+  loan_bowls: true
+  bar_clubhouse: true
+  website: "https://www.cblawnbowls.com/"
+  maps_query: "Chesapeake+Bay+Lawn+Bowling+Club+1860+Twiggs+Ferry+Road+Hartfield+VA+23071"
+  profile_page: true
+  summary: "Active Mid-Atlantic lawn bowling club in Hartfield, Virginia sharing championship grass lawns with the Chesapeake Bay Croquet Club and hosting regional play."
+  about: >
+    Set along Virginia's scenic Middle Peninsula in Hartfield, the Chesapeake Bay Lawn Bowling Club shares meticulously groomed championship grass courts with the Chesapeake Bay Croquet Club. Thanks to coastal Virginia's milder climate, the club enjoys an extended April–November playing window, welcoming visiting Bowls USA Northeast Division players and offering beginner coaching with loan bowls.
+
+- slug: "williamsburg-inn-lawn-bowling-club"
+  name: "Williamsburg Inn Lawn Bowling Club"
+  city: "northeast-mid-atlantic-usa"
+  city_name: "Northeast & Mid-Atlantic USA"
+  city_url: "/bowls-clubs/bowls-clubs-in-northeast-and-mid-atlantic-usa/"
+  country: "United States"
+  country_code: "US"
+  area: "Historic Triangle, Virginia"
+  address: "136 E Francis Street (Behind the Williamsburg Inn), Williamsburg, VA"
+  postcode: "23185"
+  surfaces:
+    - "Outdoor Grass"
+  formats:
+    - "Flat Green"
+    - "Social Bowls"
+    - "Tournament"
+  season: "April–November (Regular club draws, resort play & NED tournaments)"
+  rinks_info: "Professional championship grass green (est. 1966)"
+  beginner_friendly: true
+  barefoot_social: false
+  loan_bowls: true
+  bar_clubhouse: true
+  website: "https://www.colonialwilliamsburg.com/"
+  maps_query: "Williamsburg+Inn+136+E+Francis+St+Williamsburg+VA+23185"
+  profile_page: true
+  summary: "Established in 1966 behind Colonial Williamsburg's iconic Williamsburg Inn, featuring Virginia's premier championship grass green and a large NED membership."
+  about: >
+    Established in 1966 on the manicured grounds behind the historic Williamsburg Inn in Colonial Williamsburg, the Williamsburg Inn Lawn Bowling Club is one of the largest and most active clubs in Bowls USA's Northeast Division. Its professional-grade natural grass green hosts regular member draws, regional tournaments, and introductory sessions for newcomers and resort visitors with club loan bowls available.

@@ -10,7 +10,7 @@ description: "Find indoor and lawn bowls clubs near you with our comprehensive d
 background: "/img/posts/Club-Directory-1024x576.jpg"
 image: "/img/posts/Club-Directory-1024x576.jpg"
 date: 2022-06-01 13:00:00 -0400
-last_modified_at: 2026-12-01 11:45:00 +0000
+last_modified_at: 2026-12-14 09:10:00 +0000
 faqs:
   - question: "Can I try lawn bowls at a club without buying my own bowls?"
     answer: "Yes, almost every bowling club maintains sets of club loan bowls in various sizes and weights that visitors and prospective members can borrow free of charge for open days, coaching sessions, or casual roll-ups. Club coaches and experienced bowlers will measure your hand and help you pick a comfortable size before you step onto the green."
@@ -457,6 +457,32 @@ Use our master directory, regional city guides, and national governing body find
     <div class="club-region-card__footer">
       <a href="{{ '/bowls-clubs/bowls-clubs-in-arizona-and-mountain-west/' | relative_url }}" class="btn btn-brand-primary btn-sm">
         Explore Arizona &amp; Mountain West Clubs &rarr;
+      </a>
+    </div>
+  </article>
+
+  <!-- Northeast & Mid-Atlantic USA Guide Card -->
+  <article class="club-region-card club-region-card--featured">
+    <div class="club-region-card__header">
+      <h3 class="club-region-card__title">
+        <a href="{{ '/bowls-clubs/bowls-clubs-in-northeast-and-mid-atlantic-usa/' | relative_url }}">Northeast &amp; Mid-Atlantic USA Bowls Clubs</a>
+      </h3>
+      <span class="club-badge club-badge--gold">Complete Guide</span>
+    </div>
+    <p class="club-region-card__location">
+      <i class="fas fa-map-marker-alt text-muted" aria-hidden="true"></i> NY, NJ, PA, CT, MA &amp; VA (Northeast Division)
+    </p>
+    <div class="club-region-card__badges">
+      <span class="club-badge club-badge--light"><i class="fas fa-leaf" aria-hidden="true"></i> Bentgrass Greens (10–13s)</span>
+      <span class="club-badge club-badge--light"><i class="fas fa-tree" aria-hidden="true"></i> Historic Park &amp; Resort Greens</span>
+      <span class="club-badge club-badge--info"><i class="fas fa-calendar-alt" aria-hidden="true"></i> May–Oct Season</span>
+    </div>
+    <p class="club-region-card__desc">
+      Explore 10 Bowls USA Northeast Division clubs from Manhattan's Central Park and Pittsburgh's Frick Park to Bloomfield (NJ), West Hartford, the Poconos, and Colonial Williamsburg.
+    </p>
+    <div class="club-region-card__footer">
+      <a href="{{ '/bowls-clubs/bowls-clubs-in-northeast-and-mid-atlantic-usa/' | relative_url }}" class="btn btn-brand-primary btn-sm">
+        Explore Northeast &amp; Mid-Atlantic Clubs &rarr;
       </a>
     </div>
   </article>
