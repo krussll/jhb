@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "The History Of Lawn Bowls | A Helpful Guide"
+seo_title: "History of Lawn Bowls: Origins, Rules & Evolution"
 author: reece
 categories: [ help ]
 featured: false

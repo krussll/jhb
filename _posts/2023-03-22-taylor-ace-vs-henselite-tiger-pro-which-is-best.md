@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Ace vs Henselite Tiger Pro | Which is Best?"
-seo_title: "Taylor Ace vs Henselite Tiger Pro: Bias, Grip & Price Comparison"
+seo_title: "Taylor Ace vs Henselite Tiger Pro: Bias & Price Compared"
 model_a: "taylor-ace"
 model_b: "henselite-tiger-pro"
 author: reece

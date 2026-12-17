@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "How To Care For Lawn Bowls | A Helpful Guide"
+seo_title: "How to Care for Lawn Bowls: Cleaning, Storage & Polish"
 author: reece
 categories: [ help ]
 featured: false

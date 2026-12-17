@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Drakes Pride D-TEC vs Drakes Pride XP | Which is Best?"
-seo_title: "Drakes Pride d-tec vs Drakes Pride XP: Bias, Grip & Price Comparison"
+seo_title: "Drakes Pride d-tec vs Drakes Pride XP: Bias & Price Compared"
 model_a: "drakes-pride-d-tec"
 model_b: "drakes-pride-xp"
 author: reece

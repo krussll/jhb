@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Crown Green Bowls Tactics | A Complete Guide"
+seo_title: "Crown Green Bowls Tactics: Marks, Bias & Strategy"
 author: reece
 categories: [ crown-green-bowls ]
 featured: false

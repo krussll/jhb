@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "What Is A Toucher In Lawn Bowls? | A Simple Guide"
+seo_title: "What Is a Toucher in Lawn Bowls? Rules & Ditch Play"
 author: reece
 categories: [ help ]
 featured: false

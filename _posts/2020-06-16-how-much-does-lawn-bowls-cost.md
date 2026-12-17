@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "How Much Does Lawn Bowls Cost? | A Complete Guide"
+seo_title: "How Much Does Lawn Bowls Cost? Equipment & Club Fees"
 author: reece
 categories: [ help ]
 featured: false

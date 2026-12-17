@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Should Lawn Bowls Be Polished? | ANSWERED"
+seo_title: "Should Lawn Bowls Be Polished? Pros, Cons & Rules"
 author: reece
 categories: [ help ]
 featured: false

@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Using Aiming Points In Lawn Bowls | A Complete Guide"
+seo_title: "Using Aiming Points in Lawn Bowls: How to Judge Line"
 author: reece
 categories: [ guide ]
 featured: false

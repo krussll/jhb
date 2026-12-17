@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor International vs Taylor Lignoid | Which is Best?"
-seo_title: "Taylor International vs Taylor Lignoid: Bias, Grip & Price Comparison"
+seo_title: "Taylor International vs Taylor Lignoid: Bias & Price Compared"
 model_a: "taylor-international"
 model_b: "taylor-lignoid"
 author: reece

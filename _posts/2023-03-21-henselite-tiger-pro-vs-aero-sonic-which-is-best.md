@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Henselite Tiger Pro vs Aero Sonic | Which is Best?"
-seo_title: "Henselite Tiger Pro vs Aero Sonic: Bias, Grip & Price Comparison"
+seo_title: "Henselite Tiger Pro vs Aero Sonic: Bias & Price Compared"
 model_a: "henselite-tiger-pro"
 model_b: "aero-sonic"
 author: reece

@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor International vs Legacy SL | Which is Best?"
-seo_title: "Taylor International vs Taylor Legacy SL: Bias, Grip & Price Comparison"
+seo_title: "Taylor International vs Taylor Legacy SL: Bowls Compared"
 model_a: "taylor-international"
 model_b: "taylor-legacy-sl"
 author: reece

@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Legacy SL vs Aero GrooVe | Which is Best?"
-seo_title: "Taylor Legacy SL vs Aero GrooVe: Bias, Grip & Price Comparison"
+seo_title: "Taylor Legacy SL vs Aero GrooVe: Bias & Price Compared"
 model_a: "taylor-legacy-sl"
 model_b: "aero-groove"
 author: reece

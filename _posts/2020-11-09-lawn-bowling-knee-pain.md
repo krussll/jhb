@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Lawn Bowling Knee Pain | A Helpful Guide"
+seo_title: "Lawn Bowling with Knee Pain: Delivery Tips & Aids"
 author: reece
 categories: [ help ]
 featured: false

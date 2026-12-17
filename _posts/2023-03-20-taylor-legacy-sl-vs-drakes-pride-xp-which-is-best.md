@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Legacy SL vs Drakes Pride XP | Which is Best?"
-seo_title: "Taylor Legacy SL vs Drakes Pride XP: Bias, Grip & Price Comparison"
+seo_title: "Taylor Legacy SL vs Drakes Pride XP: Bias & Price Compared"
 model_a: "taylor-legacy-sl"
 model_b: "drakes-pride-xp"
 author: reece

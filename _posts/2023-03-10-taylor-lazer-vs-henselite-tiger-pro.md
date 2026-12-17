@@ -1,15 +1,18 @@
 ---
 layout: post
 title:  "Taylor Lazer vs Henselite Tiger Pro | Which is Best?"
-seo_title: "Taylor Lazer vs Henselite Tiger Pro: Bias, Grip & Price Comparison"
+seo_title: "Taylor Lazer vs Henselite Tiger Pro: Bias & Price Compared"
 model_a: "taylor-lazer"
 model_b: "henselite-tiger-pro"
 author: reece
 categories: [ review, bowls ]
 featured: false
 description: "Compare Taylor Lazer vs Henselite Tiger Pro: narrow bias vs mid bias line (2.5 vs 5.4) tested on indoor carpet surfaces. £385 vs £435 RRP (used £120–£160)."
-last_modified_at: 2026-11-15 09:05:42 +0000
+last_modified_at: 2026-12-17 09:26:58 +0000
 date: 2023-03-10 13:00:00 -0400
+redirect_from:
+  - /review/bowls/taylor-lazer-vs-henselite-tiger-pro-which-is-best/
+  - /bowls/review/taylor-lazer-vs-henselite-tiger-pro-which-is-best
 ---
 <p>Are you a beginner struggling to choose the right lawn bowl? With so many different options available, it can be a daunting task. But don't worry, in this guide, I will be comparing two of the most popular models - the Taylor Lazer and the Henselite Tiger Pro.</p>
 
@@ -131,7 +134,7 @@ date: 2023-03-10 13:00:00 -0400
 
 <p>When comparing the grips on the Henselite Tiger Pro and the Taylor Lazer, it is clear that both have their unique advantages. The Henselite Tiger Pro comes with the Henselite Mega grip, which is an embedded grip that is considered to be more modern and better than traditional dimple grips. </p>
 
-<p>This grip provides better control and a smoother release, making it ideal for bowlers who play on a variety of surfaces both indoors and outdoors.</p>
+<p>This grip provides better control and a smoother release, making it ideal for bowlers who play on a variety of surfaces both indoors and outdoors. Note that an embedded grip can also make the bowl feel slightly smaller in the hand, which can be a plus or a minus depending on personal preference.</p>
 
 <p>On the other hand, the Taylor Lazer comes with the Taylor Progrip, which is a dimple grip that is considered to be one of the best around. While it may not be as modern as the Henselite Mega grip, it is still a high-quality grip that provides excellent control and comfort. </p>
 
@@ -157,7 +160,7 @@ date: 2023-03-10 13:00:00 -0400
 
 <p>However, it's worth noting that the Henselite Tiger Pro is a mid-biased bowl that is suitable for both indoor and outdoor play, so if you play all year round you certainly will get your monies worth.</p>
 
-<p>Another factor to consider is the availability of these bowls on second-hand marketplaces. The Henselite Tiger Pro cannot be found on online second-hand marketplaces such as eBay, which means that if you're looking to purchase a second-hand set, you may struggle to find them. </p>
+<p>Another factor to consider is the availability of these bowls on second-hand marketplaces. The Henselite Tiger Pro is much harder to find on online second-hand marketplaces such as eBay—and when sets do appear, they typically sell for £250-£300—meaning you may struggle to pick up a bargain used set. </p>
 
 <p>On the other hand, the Taylor Lazer can be found on online second-hand marketplaces such as eBay, with prices ranging from around £150-£170. This could be an important consideration for those who are on a budget or looking to save money on their lawn bowls.</p>
 

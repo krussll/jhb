@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor International vs Drakes Pride D-TEC | Which is Best?"
-seo_title: "Taylor International vs Drakes Pride d-tec: Bias, Grip & Price Comparison"
+seo_title: "Taylor International vs Drakes Pride d-tec: Bowls Compared"
 model_a: "taylor-international"
 model_b: "drakes-pride-d-tec"
 author: reece

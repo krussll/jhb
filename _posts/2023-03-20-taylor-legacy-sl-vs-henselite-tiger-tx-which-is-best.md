@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Legacy SL vs Henselite Tiger TX | Which is Best?"
-seo_title: "Taylor Legacy SL vs Henselite Tiger TX: Bias, Grip & Price Comparison"
+seo_title: "Taylor Legacy SL vs Henselite Tiger TX: Bias & Price Compared"
 model_a: "taylor-legacy-sl"
 model_b: "henselite-tiger-tx"
 author: reece

@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Average Age Of Lawn Bowls Players | A Simple Guide"
+seo_title: "Average Age of Lawn Bowls Players & Participation Stats"
 author: reece
 categories: [ help ]
 featured: false

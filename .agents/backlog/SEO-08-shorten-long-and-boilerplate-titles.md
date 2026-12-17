@@ -3,7 +3,7 @@
 - **Source document:** `.agents/seo-review-plan.md` (QW8)
 - **Owner:** 🤖 Agent (Content Curator)
 - **Priority:** Medium
-- **Status:** Not started
+- **Status:** Done
 - **Depends on:** None
 
 ## Task
@@ -19,6 +19,6 @@ Shorten the 93 titles exceeding 65 characters and rewrite the 41 boilerplate-suf
 - Typical CTR gain of 5–15% on affected pages that already have search impressions.
 
 ## Completion criteria
-- [ ] All 93 over-long `"vs"` / post `seo_title` tags shortened to ≤65 characters.
-- [ ] All 41 boilerplate-suffix posts given intent-led `seo_title` front matter (≤65 chars).
-- [ ] `bundle exec jekyll build` completes without errors and zero indexable titles exceed 65 characters.
+- [x] All 93 over-long `"vs"` / post `seo_title` tags shortened to ≤65 characters.
+- [x] All 41 boilerplate-suffix posts given intent-led `seo_title` front matter (≤65 chars).
+- [x] `bundle exec jekyll build` completes without errors and zero indexable titles exceed 65 characters.

@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Legacy SL vs Drakes Pride Professional | Which is Best?"
-seo_title: "Taylor Legacy SL vs Drakes Pride Professional: Bias, Grip & Price Comparison"
+seo_title: "Taylor Legacy SL vs Drakes Pride Professional: Bowls Compared"
 model_a: "taylor-legacy-sl"
 model_b: "drakes-pride-professional"
 author: reece

@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Lawn Bowls Fours Tactics | A Complete Guide"
+seo_title: "Lawn Bowls Fours Tactics: Team Roles & Strategy"
 author: reece
 categories: [ help ]
 featured: false

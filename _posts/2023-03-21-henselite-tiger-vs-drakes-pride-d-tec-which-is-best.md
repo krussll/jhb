@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Henselite Tiger vs Drakes Pride D-TEC | Which is Best?"
-seo_title: "Henselite Tiger vs Drakes Pride d-tec: Bias, Grip & Price Comparison"
+seo_title: "Henselite Tiger vs Drakes Pride d-tec: Bias & Price Compared"
 model_a: "henselite-tiger"
 model_b: "drakes-pride-d-tec"
 author: reece

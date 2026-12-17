@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Crown Green Bowls Tips For Beginners | A Complete Guide"
+seo_title: "Crown Green Bowls Tips for Beginners: Stance & Delivery"
 author: reece
 categories: [ crown-green-bowls ]
 featured: false

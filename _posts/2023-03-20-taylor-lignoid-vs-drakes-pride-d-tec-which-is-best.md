@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Lignoid vs Drakes Pride D-TEC | Which is Best?"
-seo_title: "Taylor Lignoid vs Drakes Pride d-tec: Bias, Grip & Price Comparison"
+seo_title: "Taylor Lignoid vs Drakes Pride d-tec: Bias & Price Compared"
 model_a: "taylor-lignoid"
 model_b: "drakes-pride-d-tec"
 author: reece

@@ -3,7 +3,7 @@
 - **Source document:** `.agents/seo-review-plan.md` (QW7)
 - **Owner:** 🤖 Agent (Content Curator & Frontend Implementation)
 - **Priority:** High
-- **Status:** Not started
+- **Status:** Done
 - **Depends on:** None
 
 ## Task
@@ -18,6 +18,6 @@ Consolidate the duplicate Taylor Lazer vs Henselite Tiger Pro posts and disambig
 - Location-qualified club `<title>` tags fix title clashes and better match local `"[town] bowls club"` queries.
 
 ## Completion criteria
-- [ ] Duplicate Taylor Lazer vs Tiger Pro post merged and redirected via `redirect_from`.
-- [ ] Club `<title>` pattern in `_includes/head.html` includes location context (city/area) while staying within ~65 characters.
-- [ ] `bundle exec jekyll build` completes with zero duplicate `<title>` tags across all posts and clubs.
+- [x] Duplicate Taylor Lazer vs Tiger Pro post merged and redirected via `redirect_from`.
+- [x] Club `<title>` pattern in `_includes/head.html` includes location context (city/area) while staying within ~65 characters.
+- [x] `bundle exec jekyll build` completes with zero duplicate `<title>` tags across all posts and clubs.

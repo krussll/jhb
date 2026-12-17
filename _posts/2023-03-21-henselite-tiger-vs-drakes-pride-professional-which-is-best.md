@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Henselite Tiger vs Drakes Pride Professional | Which is Best?"
-seo_title: "Henselite Tiger vs Drakes Pride Professional: Bias, Grip & Price Comparison"
+seo_title: "Henselite Tiger vs Drakes Pride Professional: Bowls Compared"
 model_a: "henselite-tiger"
 model_b: "drakes-pride-professional"
 author: reece

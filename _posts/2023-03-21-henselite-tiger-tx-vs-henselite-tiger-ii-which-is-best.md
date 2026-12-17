@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Henselite Tiger TX vs Henselite Tiger II | Which is Best?"
-seo_title: "Henselite Tiger TX vs Henselite Tiger II: Bias, Grip & Price Comparison"
+seo_title: "Henselite Tiger TX vs Henselite Tiger II: Bowls Compared"
 model_a: "henselite-tiger-tx"
 model_b: "henselite-tiger-ii"
 author: reece

@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Legacy SL vs Henselite Tiger Pro | Which is Best?"
-seo_title: "Taylor Legacy SL vs Henselite Tiger Pro: Bias, Grip & Price Comparison"
+seo_title: "Taylor Legacy SL vs Henselite Tiger Pro: Bowls Compared"
 model_a: "taylor-legacy-sl"
 model_b: "henselite-tiger-pro"
 author: reece

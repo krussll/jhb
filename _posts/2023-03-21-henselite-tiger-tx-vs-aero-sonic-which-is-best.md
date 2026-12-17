@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Henselite Tiger TX vs Aero Sonic | Which is Best?"
-seo_title: "Henselite Tiger TX vs Aero Sonic: Bias, Grip & Price Comparison"
+seo_title: "Henselite Tiger TX vs Aero Sonic: Bias & Price Compared"
 model_a: "henselite-tiger-tx"
 model_b: "aero-sonic"
 author: reece

@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Vector VS vs Aero GrooVe | Which is Best?"
-seo_title: "Taylor Vector VS vs Aero GrooVe: Bias, Grip & Price Comparison"
+seo_title: "Taylor Vector VS vs Aero GrooVe: Bias & Price Compared"
 model_a: "taylor-vector-vs"
 model_b: "aero-groove"
 author: reece

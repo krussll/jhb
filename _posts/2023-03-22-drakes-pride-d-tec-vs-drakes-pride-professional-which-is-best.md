@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Drakes Pride D-TEC vs Drakes Pride Professional | Which is Best?"
-seo_title: "Drakes Pride d-tec vs Drakes Pride Professional: Bias, Grip & Price Comparison"
+seo_title: "Drakes Pride d-tec vs Drakes Pride Professional: Bowls Compared"
 model_a: "drakes-pride-d-tec"
 model_b: "drakes-pride-professional"
 author: reece

@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Lazer vs Taylor Legacy SL | Which is Best?"
-seo_title: "Taylor Lazer vs Taylor Legacy SL: Bias, Grip & Price Comparison"
+seo_title: "Taylor Lazer vs Taylor Legacy SL: Bias & Price Compared"
 model_a: "taylor-lazer"
 model_b: "taylor-legacy-sl"
 author: reece

@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Henselite Tiger vs Aero Quantum | Which is Best?"
-seo_title: "Henselite Tiger vs Aero Quantum: Bias, Grip & Price Comparison"
+seo_title: "Henselite Tiger vs Aero Quantum: Bias & Price Compared"
 model_a: "henselite-tiger"
 model_b: "aero-quantum"
 author: reece

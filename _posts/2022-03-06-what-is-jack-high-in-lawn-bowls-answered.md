@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "What Is Jack High In Lawn Bowls? | Answered!"
+seo_title: "What Is Jack High in Lawn Bowls? Meaning & Strategy"
 author: reece
 categories: [ help ]
 featured: false

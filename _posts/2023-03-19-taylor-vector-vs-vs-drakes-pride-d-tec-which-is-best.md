@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Vector VS vs Drakes Pride D-TEC | Which is Best?"
-seo_title: "Taylor Vector VS vs Drakes Pride d-tec: Bias, Grip & Price Comparison"
+seo_title: "Taylor Vector VS vs Drakes Pride d-tec: Bias & Price Compared"
 model_a: "taylor-vector-vs"
 model_b: "drakes-pride-d-tec"
 author: reece

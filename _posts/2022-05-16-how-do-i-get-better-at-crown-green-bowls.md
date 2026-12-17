@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "How Do I Get Better At Crown Green Bowls? | A Beginner's Guide"
+seo_title: "How to Get Better at Crown Green Bowls: Drills & Tips"
 author: reece
 categories: [ crown-green-bowls ]
 featured: false

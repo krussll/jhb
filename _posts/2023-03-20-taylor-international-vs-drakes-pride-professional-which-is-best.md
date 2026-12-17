@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor International vs Drakes Pride Professional | Which is Best?"
-seo_title: "Taylor International vs Drakes Pride Professional: Bias, Grip & Price Comparison"
+seo_title: "Taylor International vs Drakes Pride Professional: Bowls Compared"
 model_a: "taylor-international"
 model_b: "drakes-pride-professional"
 author: reece

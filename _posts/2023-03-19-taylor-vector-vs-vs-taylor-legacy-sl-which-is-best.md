@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Vector VS vs Taylor Legacy SL | Which is Best?"
-seo_title: "Taylor Vector VS vs Taylor Legacy SL: Bias, Grip & Price Comparison"
+seo_title: "Taylor Vector VS vs Taylor Legacy SL: Bias & Price Compared"
 model_a: "taylor-vector-vs"
 model_b: "taylor-legacy-sl"
 author: reece

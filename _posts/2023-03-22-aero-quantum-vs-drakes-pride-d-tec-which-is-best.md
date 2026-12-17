@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Aero Quantum vs Drakes Pride D-TEC | Which is Best?"
-seo_title: "Aero Quantum vs Drakes Pride d-tec: Bias, Grip & Price Comparison"
+seo_title: "Aero Quantum vs Drakes Pride d-tec: Bias & Price Compared"
 model_a: "aero-quantum"
 model_b: "drakes-pride-d-tec"
 author: reece

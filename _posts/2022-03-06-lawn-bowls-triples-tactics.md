@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Lawn Bowls Triples Tactics | A Complete Guide"
+seo_title: "Lawn Bowls Triples Tactics: Roles & Shot Selection"
 author: reece
 categories: [ help ]
 description: "Learn winning triples lawn bowls tactics: responsibilities for leads, seconds, and skips, team communication, and head-building strategies."

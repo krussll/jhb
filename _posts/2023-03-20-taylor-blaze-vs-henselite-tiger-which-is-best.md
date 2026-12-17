@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Blaze vs Henselite Tiger | Which is Best?"
-seo_title: "Taylor Blaze vs Henselite Tiger: Bias, Grip & Price Comparison"
+seo_title: "Taylor Blaze vs Henselite Tiger: Bias & Price Compared"
 model_a: "taylor-blaze"
 model_b: "henselite-tiger"
 author: reece

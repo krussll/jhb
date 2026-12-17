@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "How Lawn Bowls Are Made | A Simple Guide"
+seo_title: "How Lawn Bowls Are Made: Materials, Bias & Testing"
 author: reece
 categories: [ help ]
 featured: false

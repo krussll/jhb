@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Lignoid vs Henselite Tiger Pro | Which is Best?"
-seo_title: "Taylor Lignoid vs Henselite Tiger Pro: Bias, Grip & Price Comparison"
+seo_title: "Taylor Lignoid vs Henselite Tiger Pro: Bias & Price Compared"
 model_a: "taylor-lignoid"
 model_b: "henselite-tiger-pro"
 author: reece

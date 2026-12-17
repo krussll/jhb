@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor International vs Henselite Tiger | Which is Best?"
-seo_title: "Taylor International vs Henselite Tiger: Bias, Grip & Price Comparison"
+seo_title: "Taylor International vs Henselite Tiger: Bowls Compared"
 model_a: "taylor-international"
 model_b: "henselite-tiger"
 author: reece

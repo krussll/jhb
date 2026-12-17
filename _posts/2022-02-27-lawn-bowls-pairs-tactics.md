@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Lawn Bowls Pairs Tactics | A Complete Guide"
+seo_title: "Lawn Bowls Pairs Tactics: Lead & Skip Strategy"
 author: reece
 categories: [ help ]
 description: "A complete guide to lawn bowls pairs tactics: lead and skip roles, shot strategy, tactical communication, and controlling each end."

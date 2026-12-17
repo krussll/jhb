@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Lawn Bowls Tips For Skips | A Helpful Guide"
+seo_title: "Lawn Bowls Tips for Skips: Head Reading & Tactics"
 author: reece
 categories: [ help ]
 featured: false

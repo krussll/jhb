@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Vector VS vs Henselite Tiger EVO | Which is Best?"
-seo_title: "Taylor Vector VS vs Henselite Tiger EVO: Bias, Grip & Price Comparison"
+seo_title: "Taylor Vector VS vs Henselite Tiger EVO: Bowls Compared"
 model_a: "taylor-vector-vs"
 model_b: "henselite-tiger-evo"
 author: reece

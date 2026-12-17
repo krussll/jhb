@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Line And Length In Lawn Bowls | How To Win At Bowls"
+seo_title: "Line and Length in Lawn Bowls: How to Master Both"
 author: reece
 categories: [ help ]
 description: "The foundation of bowls is line and length. If you have control over these two factors then you will be able to play any shot in the book - but just how do you control your line and length? In this guide I'll run through everything you need to know."

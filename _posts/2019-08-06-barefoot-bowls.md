@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Complete Guide to Barefoot Bowls"
+seo_title: "Barefoot Bowls: Rules, What to Wear & How to Play"
 author: reece
 categories: [ help ]
 featured: false

@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Rules Of Short Mat Bowls | A Complete Guide"
+seo_title: "Short Mat Bowls Rules: Scoring, Mat Size & Etiquette"
 author: reece
 categories: [ help ]
 featured: false

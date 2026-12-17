@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Lawn Bowls Clubs In Northeast & Mid-Atlantic USA | Bowls USA Northeast Division Directory"
-seo_title: "Lawn Bowls Clubs in Northeast & Mid-Atlantic USA | NED Directory"
+seo_title: "Northeast & Mid-Atlantic USA Lawn Bowls Clubs Directory"
 author: reece
 categories: [ bowls-clubs ]
 club_region: northeast-mid-atlantic-usa

@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "The Best Lawn Bowls For Ladies | A Helpful Guide"
+seo_title: "Best Lawn Bowls for Ladies: Top Models & Sizing"
 author: reece
 categories: [ help ]
 featured: false

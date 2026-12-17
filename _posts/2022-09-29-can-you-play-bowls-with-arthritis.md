@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Can You Play Bowls With Arthritis? | A Simple Guide"
+seo_title: "Playing Lawn Bowls with Arthritis: Aids & Tips"
 author: reece
 categories: [ help ]
 featured: false

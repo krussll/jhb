@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Vector VS vs Henselite Tiger II | Which is Best?"
-seo_title: "Taylor Vector VS vs Henselite Tiger II: Bias, Grip & Price Comparison"
+seo_title: "Taylor Vector VS vs Henselite Tiger II: Bias & Price Compared"
 model_a: "taylor-vector-vs"
 model_b: "henselite-tiger-ii"
 author: reece

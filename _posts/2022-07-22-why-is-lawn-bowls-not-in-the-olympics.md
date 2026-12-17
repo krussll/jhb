@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Why Is Lawn Bowls Not In The Olympics? | ANSWERED"
+seo_title: "Why Is Lawn Bowls Not in the Olympics? IOC Criteria"
 author: reece
 categories: [ help ]
 featured: false

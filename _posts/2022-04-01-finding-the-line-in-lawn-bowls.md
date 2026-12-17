@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Finding The Line In Lawn Bowls | A Beginners Guide"
+seo_title: "Finding the Line in Lawn Bowls: Aiming & Green Speed"
 author: reece
 categories: [ help ]
 featured: false

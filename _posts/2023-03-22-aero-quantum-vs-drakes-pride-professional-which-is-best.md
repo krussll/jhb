@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Aero Quantum vs Drakes Pride Professional | Which is Best?"
-seo_title: "Aero Quantum vs Drakes Pride Professional: Bias, Grip & Price Comparison"
+seo_title: "Aero Quantum vs Drakes Pride Professional: Bowls Compared"
 model_a: "aero-quantum"
 model_b: "drakes-pride-professional"
 author: reece

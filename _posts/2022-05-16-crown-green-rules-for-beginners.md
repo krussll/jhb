@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Crown Green Rules for Beginners | A Complete Guide"
+seo_title: "Crown Green Bowls Rules: Scoring, Jacks & Etiquette"
 author: reece
 categories: [ crown-green-bowls ]
 featured: false

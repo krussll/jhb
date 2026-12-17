@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Why Do Lawn Bowlers Wear White? | A Clear Guide"
+seo_title: "Why Do Lawn Bowlers Wear White? Tradition & Club Rules"
 author: reece
 categories: [ help ]
 featured: false

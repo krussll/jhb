@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Can You Play Lawn Bowls When Pregnant? | ANSWERED"
+seo_title: "Can You Play Lawn Bowls When Pregnant? Safety Tips"
 author: reece
 categories: [ help ]
 featured: false

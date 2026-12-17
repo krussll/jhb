@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Blaze vs Drakes Pride PRO-50 | Which is Best?"
-seo_title: "Taylor Blaze vs Drakes Pride PRO-50: Bias, Grip & Price Comparison"
+seo_title: "Taylor Blaze vs Drakes Pride PRO-50: Bias & Price Compared"
 model_a: "taylor-blaze"
 model_b: "drakes-pride-pro-50"
 author: reece

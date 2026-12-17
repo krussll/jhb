@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor International vs Aero Sonic | Which is Best?"
-seo_title: "Taylor International vs Aero Sonic: Bias, Grip & Price Comparison"
+seo_title: "Taylor International vs Aero Sonic: Bias & Price Compared"
 model_a: "taylor-international"
 model_b: "aero-sonic"
 author: reece

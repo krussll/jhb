@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Lignoid vs Drakes Pride Professional | Which is Best?"
-seo_title: "Taylor Lignoid vs Drakes Pride Professional: Bias, Grip & Price Comparison"
+seo_title: "Taylor Lignoid vs Drakes Pride Professional: Bowls Compared"
 model_a: "taylor-lignoid"
 model_b: "drakes-pride-professional"
 author: reece

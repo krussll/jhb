@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Best Lawn Bowls Stance | A Complete Guide"
+seo_title: "Best Lawn Bowls Stance: Balance, Footwork & Alignment"
 author: reece
 categories: [ help ]
 featured: false

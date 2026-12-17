@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Types Of Grips On Lawn Bowls | Which One Is Best?"
+seo_title: "Types of Grips on Lawn Bowls: How to Choose Yours"
 author: reece
 categories: [ guide ]
 featured: false

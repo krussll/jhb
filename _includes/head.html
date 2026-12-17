@@ -109,6 +109,23 @@
   only appended when the full title stays under 70 characters (Bing guidance).
   {% endcomment %}
   {% assign title_tag_base = page.seo_title | default: page.title %}
+  {% if page.seo_title == nil and title_tag_base %}
+  {% if page.collection == 'clubs' or page.layout == 'club' %}
+  {% assign club_city_fallback = page.city | capitalize %}
+  {% assign club_title_location = page.city_name | default: club_city_fallback %}
+  {% if club_title_location and club_title_location != "" %}
+  {% assign title_base_down = title_tag_base | downcase %}
+  {% assign club_loc_down = club_title_location | downcase %}
+  {% unless title_base_down contains club_loc_down %}
+  {% assign club_title_with_loc = title_tag_base | append: ', ' | append: club_title_location %}
+  {% assign club_title_with_loc_check = club_title_with_loc | escape %}
+  {% if club_title_with_loc_check.size <= 65 %}
+  {% assign title_tag_base = club_title_with_loc %}
+  {% endif %}
+  {% endunless %}
+  {% endif %}
+  {% endif %}
+  {% endif %}
   {% if is_paginated_subpage and title_tag_base %}
   {% assign title_tag_base = title_tag_base | append: ' - Page ' | append: paginator.page %}
   {% endif %}

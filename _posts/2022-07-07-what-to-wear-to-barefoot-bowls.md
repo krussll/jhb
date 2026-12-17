@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "What To Wear To Barefoot Bowls | A Beginners Guide"
+seo_title: "What to Wear to Barefoot Bowls: Dress Code & Footwear"
 author: reece
 categories: [ help ]
 featured: false

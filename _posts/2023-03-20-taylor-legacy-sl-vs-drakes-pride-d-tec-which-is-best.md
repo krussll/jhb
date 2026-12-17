@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Legacy SL vs Drakes Pride D-TEC | Which is Best?"
-seo_title: "Taylor Legacy SL vs Drakes Pride d-tec: Bias, Grip & Price Comparison"
+seo_title: "Taylor Legacy SL vs Drakes Pride d-tec: Bias & Price Compared"
 model_a: "taylor-legacy-sl"
 model_b: "drakes-pride-d-tec"
 author: reece

@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Best Lawn Bowls For Skips | A Complete Guide"
+seo_title: "Best Lawn Bowls for Skips: Bias, Draw & Drive Models"
 author: reece
 categories: [ guide ]
 featured: false

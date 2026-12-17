@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor International vs Drakes Pride XP | Which is Best?"
-seo_title: "Taylor International vs Drakes Pride XP: Bias, Grip & Price Comparison"
+seo_title: "Taylor International vs Drakes Pride XP: Bowls Compared"
 model_a: "taylor-international"
 model_b: "drakes-pride-xp"
 author: reece

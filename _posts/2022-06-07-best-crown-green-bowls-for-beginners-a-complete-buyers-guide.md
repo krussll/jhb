@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Best Crown Green Bowls for Beginners | A Complete Buyers Guide"
+seo_title: "Best Crown Green Bowls for Beginners: Top Models"
 author: reece
 categories: [ crown-green-bowls ]
 featured: false

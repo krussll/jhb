@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Is Crown Green Bowls The Same as Lawn Bowls? | Answered!"
+seo_title: "Is Crown Green Bowls the Same as Lawn Bowls?"
 author: reece
 categories: [ crown-green-bowls ]
 featured: false

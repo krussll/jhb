@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Drakes Pride PRO-50 vs Drakes Pride XP | Which is Best?"
-seo_title: "Drakes Pride PRO-50 vs Drakes Pride XP: Bias, Grip & Price Comparison"
+seo_title: "Drakes Pride PRO-50 vs Drakes Pride XP: Bias & Price Compared"
 model_a: "drakes-pride-pro-50"
 model_b: "drakes-pride-xp"
 author: reece

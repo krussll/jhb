@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Aero Quantum vs Drakes Pride XP | Which is Best?"
-seo_title: "Aero Quantum vs Drakes Pride XP: Bias, Grip & Price Comparison"
+seo_title: "Aero Quantum vs Drakes Pride XP: Bias & Price Compared"
 model_a: "aero-quantum"
 model_b: "drakes-pride-xp"
 author: reece

@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor International vs Aero Quantum | Which is Best?"
-seo_title: "Taylor International vs Aero Quantum: Bias, Grip & Price Comparison"
+seo_title: "Taylor International vs Aero Quantum: Bias & Price Compared"
 model_a: "taylor-international"
 model_b: "aero-quantum"
 author: reece

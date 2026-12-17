@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Indoor Lawn Bowls | Common Questions Answered"
+seo_title: "Indoor Lawn Bowls: Rules, Surfaces & How It Differs"
 author: reece
 categories: [ help ]
 featured: false

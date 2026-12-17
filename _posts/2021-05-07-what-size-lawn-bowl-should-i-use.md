@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "What Size Lawn Bowl Should I Use? | A Helpful Guide"
+seo_title: "What Size Lawn Bowl Should I Use? Sizing & Grip Chart"
 author: reece
 categories: [ help ]
 description: "Find your ideal lawn bowl size with simple hand measurements, grip tests, and size charts to ensure comfort and control on the green."

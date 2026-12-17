@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Ace vs Drakes Pride PRO-50 | Which is Best?"
-seo_title: "Taylor Ace vs Drakes Pride PRO-50: Bias, Grip & Price Comparison"
+seo_title: "Taylor Ace vs Drakes Pride PRO-50: Bias & Price Compared"
 model_a: "taylor-ace"
 model_b: "drakes-pride-pro-50"
 author: reece

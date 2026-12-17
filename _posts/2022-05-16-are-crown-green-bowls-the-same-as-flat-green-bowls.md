@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Are Crown Green Bowls The Same As Flat Green Bowls? | Answered!"
+seo_title: "Crown Green vs Flat Green Bowls: Key Differences"
 author: reece
 categories: [ crown-green-bowls ]
 featured: false

@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Lazer vs Taylor Vector VS | Which is Best?"
-seo_title: "Taylor Lazer vs Taylor Vector VS: Bias, Grip & Price Comparison"
+seo_title: "Taylor Lazer vs Taylor Vector VS: Bias & Price Compared"
 model_a: "taylor-lazer"
 model_b: "taylor-vector-vs"
 author: reece

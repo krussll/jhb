@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Blaze vs Taylor Legacy SL | Which is Best?"
-seo_title: "Taylor Blaze vs Taylor Legacy SL: Bias, Grip & Price Comparison"
+seo_title: "Taylor Blaze vs Taylor Legacy SL: Bias & Price Compared"
 model_a: "taylor-blaze"
 model_b: "taylor-legacy-sl"
 author: reece

@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Henselite Tiger Pro vs Aero GrooVe | Which is Best?"
-seo_title: "Henselite Tiger Pro vs Aero GrooVe: Bias, Grip & Price Comparison"
+seo_title: "Henselite Tiger Pro vs Aero GrooVe: Bias & Price Compared"
 model_a: "henselite-tiger-pro"
 model_b: "aero-groove"
 author: reece

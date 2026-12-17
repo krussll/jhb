@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Is Bowls A Sport? | A Complete Guide"
+seo_title: "Is Lawn Bowls a Sport? Physical Demands & Recognition"
 author: reece
 categories: [ help ]
 featured: false

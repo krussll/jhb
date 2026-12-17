@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "What Weight Lawn Bowls Do I Need? | A Complete Guide"
+seo_title: "What Weight Lawn Bowls Do I Need? Heavy vs Medium"
 author: reece
 categories: [ help ]
 featured: false

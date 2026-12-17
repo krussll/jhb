@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Legacy SL vs Taylor Lignoid | Which is Best?"
-seo_title: "Taylor Legacy SL vs Taylor Lignoid: Bias, Grip & Price Comparison"
+seo_title: "Taylor Legacy SL vs Taylor Lignoid: Bias & Price Compared"
 model_a: "taylor-legacy-sl"
 model_b: "taylor-lignoid"
 author: reece

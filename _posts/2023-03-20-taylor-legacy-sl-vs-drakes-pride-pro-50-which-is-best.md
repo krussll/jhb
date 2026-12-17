@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Legacy SL vs Drakes Pride PRO-50 | Which is Best?"
-seo_title: "Taylor Legacy SL vs Drakes Pride PRO-50: Bias, Grip & Price Comparison"
+seo_title: "Taylor Legacy SL vs Drakes Pride PRO-50: Bowls Compared"
 model_a: "taylor-legacy-sl"
 model_b: "drakes-pride-pro-50"
 author: reece

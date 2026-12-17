@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "How do you pick a Crown Green Bowl? | A Complete Guide"
+seo_title: "How to Pick a Crown Green Bowl: Weight, Bias & Size"
 author: reece
 categories: [ crown-green-bowls ]
 featured: false

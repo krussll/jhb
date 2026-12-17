@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Lawn Bowls Dress Code | A Complete Guide"
+seo_title: "Lawn Bowls Dress Code: What to Wear & Club Rules"
 author: reece
 categories: [ help ]
 featured: false

@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "What Is A Wick In Lawn Bowls? | Simply Explained!"
+seo_title: "What Is a Wick in Lawn Bowls? Meaning & When It Counts"
 author: reece
 categories: [ help ]
 featured: false

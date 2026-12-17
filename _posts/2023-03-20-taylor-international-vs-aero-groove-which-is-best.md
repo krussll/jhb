@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor International vs Aero GrooVe | Which is Best?"
-seo_title: "Taylor International vs Aero GrooVe: Bias, Grip & Price Comparison"
+seo_title: "Taylor International vs Aero GrooVe: Bias & Price Compared"
 model_a: "taylor-international"
 model_b: "aero-groove"
 author: reece

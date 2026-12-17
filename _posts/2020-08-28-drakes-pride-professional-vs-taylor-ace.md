@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Drakes Pride Professional vs Taylor Ace - Which To Choose?"
-seo_title: "Drakes Pride Professional vs Taylor Ace: Bias, Grip & Price Comparison"
+seo_title: "Drakes Pride Professional vs Taylor Ace: Bowls Compared"
 model_a: "drakes-pride-professional"
 model_b: "taylor-ace"
 author: reece

@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Drakes Pride Professional vs Drakes Pride XP | Which is Best?"
-seo_title: "Drakes Pride Professional vs Drakes Pride XP: Bias, Grip & Price Comparison"
+seo_title: "Drakes Pride Professional vs Drakes Pride XP: Bowls Compared"
 model_a: "drakes-pride-professional"
 model_b: "drakes-pride-xp"
 author: reece

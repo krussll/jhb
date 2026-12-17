@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Guide To Short Mat Bowls | A Complete Guide"
+seo_title: "Short Mat Bowls: Rules, Equipment & How to Play"
 author: reece
 categories: [ guide ]
 featured: false

@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Is Lawn Bowls Dangerous? | A Complete Guide"
+seo_title: "Is Lawn Bowls Dangerous? Common Injuries & Safety"
 author: reece
 categories: [ help ]
 featured: false

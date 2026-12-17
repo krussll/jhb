@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Blaze vs Taylor International | Which is Best?"
-seo_title: "Taylor Blaze vs Taylor International: Bias, Grip & Price Comparison"
+seo_title: "Taylor Blaze vs Taylor International: Bias & Price Compared"
 model_a: "taylor-blaze"
 model_b: "taylor-international"
 author: reece

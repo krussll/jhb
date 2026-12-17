@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Vector VS vs Taylor International | Which is Best?"
-seo_title: "Taylor Vector VS vs Taylor International: Bias, Grip & Price Comparison"
+seo_title: "Taylor Vector VS vs Taylor International: Bowls Compared"
 model_a: "taylor-vector-vs"
 model_b: "taylor-international"
 author: reece

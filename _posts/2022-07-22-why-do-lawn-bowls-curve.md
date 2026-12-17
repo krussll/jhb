@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Why Do Lawn Bowls Curve? | A Complete Guide"
+seo_title: "Why Do Lawn Bowls Curve? Bias, Weight & Green Speed"
 author: reece
 categories: [ help ]
 featured: false

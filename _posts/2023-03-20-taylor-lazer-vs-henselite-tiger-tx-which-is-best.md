@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Taylor Lazer vs Henselite Tiger TX | Which is Best?"
-seo_title: "Taylor Lazer vs Henselite Tiger TX: Bias, Grip & Price Comparison"
+seo_title: "Taylor Lazer vs Henselite Tiger TX: Bias & Price Compared"
 model_a: "taylor-lazer"
 model_b: "henselite-tiger-tx"
 author: reece

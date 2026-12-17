@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "What Size Crown Green Bowls Should I Use? | A Complete Guide"
+seo_title: "What Size Crown Green Bowls Should I Use? Weight Guide"
 author: reece
 categories: [ crown-green-bowls ]
 featured: false
