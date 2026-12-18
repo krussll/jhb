@@ -3,6 +3,8 @@ layout: post
 title: "Indoor & Lawn Bowls Club Directory | Find a Club Near You"
 seo_title: "Bowls Club Directory | Find a Club Near You"
 permalink: /bowls-clubs/club-directory/
+redirect_from:
+  - /bowls-clubs/
 author: reece
 categories: [ bowls-clubs ]
 featured: false
@@ -10,7 +12,7 @@ description: "Find indoor and lawn bowls clubs near you with our comprehensive d
 background: "/img/posts/Club-Directory-1024x576.jpg"
 image: "/img/posts/Club-Directory-1024x576.jpg"
 date: 2022-06-01 13:00:00 -0400
-last_modified_at: 2026-12-14 09:10:00 +0000
+last_modified_at: 2026-12-18 09:15:00 +0000
 faqs:
   - question: "Can I try lawn bowls at a club without buying my own bowls?"
     answer: "Yes, almost every bowling club maintains sets of club loan bowls in various sizes and weights that visitors and prospective members can borrow free of charge for open days, coaching sessions, or casual roll-ups. Club coaches and experienced bowlers will measure your hand and help you pick a comfortable size before you step onto the green."

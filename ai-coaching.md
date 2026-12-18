@@ -3,6 +3,8 @@ layout: page
 title: AI Lawn Bowls Coaching & Training Hub
 description: Practical, zero-jargon guides on using ChatGPT, smartphone video analysis, and modern bowls apps to sharpen your delivery, plan roll-ups, and master match tactics.
 permalink: /ai-coaching/
+redirect_from:
+  - /ai/
 last_modified_at: 2026-11-06 10:48:00 +0000
 ---
 

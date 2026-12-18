@@ -3,6 +3,9 @@ layout: page
 title: Lawn Bowls Guides, Technique & Tactics
 description: Step-by-step lawn bowls guides covering delivery mechanics, line and length control, match rules, singles tactics, and green speed adjustments.
 permalink: /guides/
+redirect_from:
+  - /guide/
+  - /crown-green-bowls/
 last_modified_at: 2026-11-15 11:15:00 +0000
 ---
 

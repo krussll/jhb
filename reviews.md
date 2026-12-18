@@ -3,6 +3,9 @@ layout: page
 title: Lawn Bowls Reviews & Equipment Comparisons
 description: Independent, hands-on lawn bowls reviews and head-to-head comparisons to help you choose the right set for your game, surface, and position.
 permalink: /reviews/
+redirect_from:
+  - /review/
+  - /review/bowls/
 last_modified_at: 2026-11-15 11:15:00 +0000
 ---
 
